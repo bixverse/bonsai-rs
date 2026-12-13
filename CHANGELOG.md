@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.1
+
+**Dependencies**
+
+- Version bump to `ann-search-rs` 0.15.0, which does not mix with earlier
+  versions in one build. Same trees at the same seed.
+
 ## 0.5.0
 
 **Breaking**
